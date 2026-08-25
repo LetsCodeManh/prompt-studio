@@ -22,6 +22,16 @@ there is, and a vendor blog is not a spec sheet.**
 | nano-banana-pro | stills, reference assets | cheap and fast — bracket widely |
 | gpt-image-2 | stills | |
 
+## Head-to-head, 2026-08-24 — grey-lady, Seedance 2.5 over Kling 3.0
+
+Two stills generated in GPT, then three clips: **two on Kling 3.0, one on Seedance 2.5**.
+Verdict was instant and unhedged — **Seedance 2.5 won outright**. ~100 credits for the set.
+
+⚠ **Read this as a preference, not a law, until the prompts are in `projects/grey-lady/runs.md`.**
+It is unrecorded whether both engines received the identical string, and a two-against-one
+comparison with an unpinned prompt cannot separate *the model is better* from *that prompt
+suited it*. The rule this repo already carries applies to its own test: one variable.
+
 ## Choosing between versions
 
 ⚠⚠ **A version number is not a scalar.** A bump moves some axes and leaves others behind.
