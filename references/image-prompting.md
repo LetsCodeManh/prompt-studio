@@ -42,5 +42,3 @@ The test for Format B is not "is it a nice image". It is **"can a model read eve
 - **Two-stage when style is a hand**: photoreal first for composition, restyle second. One prompt asking for real geography *and* a painterly hand loses the hand, repeatedly. Stage one is throwaway.
 - **With two references attached, assign roles in the prompt** ("use image 1 for the character, image 2 for the style only") or the style image donates its content.
 - **Emptiness is not composition.** Stacked negatives delete depth cues and return a sticker on a backdrop. Replace absence with quiet.
-
-Full test record: `life-os-vault/grove/quests/learning/image-prompting/`.

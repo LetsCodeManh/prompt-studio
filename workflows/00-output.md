@@ -1,8 +1,8 @@
 # 00 — output
 
 **The first step, and the one that is always skipped.** Nothing creative gets written until
-this file exists. Every constraint below is knowable before a single credit is spent, and
-each one has invalidated a whole round of generation at least once.
+this file exists. Every constraint below is knowable before a single word of the prompt is
+written, and each one has invalidated a whole round of generation at least once.
 
 In: a rough intent ("a ghost loop for a mini-golf hole").
 
@@ -13,8 +13,7 @@ In: a rough intent ("a ghost loop for a mini-golf hole").
 3. **How long?** Then check it against `references/models.md`. A 20-second ask on Kling 3.0 Turbo is dead on arrival — it caps at 15.
 4. **Does it repeat?** ⚠ Say this out loud: *seamless loop is a PLAYBACK SETTING, not a file property.* Writing "seamless loop" in a prompt does nothing. The venue player has to be set to repeat (VLC → Loop, `ffplay -loop 0`). If it loops, see the two loop strategies in `references/video-prompting.md`.
 5. **Sound?** Usually no. If no, say so — it changes nothing in the prompt but it changes the delivery file.
-6. **Model** — pick from `references/models.md` against the answers above.
-7. **Budget** — credits or dollars available, and any expiry date.
+6. **Model** — pick from `references/models.md` against the answers above. Check its prompt character cap and its pin/reference slots there too; both decide what can be written at all.
 
 ## Resolution is not a screen question
 
@@ -23,7 +22,7 @@ and motion across a sequence tend to render lower — 720p against an older mode
 
 ★ **So the trade is decided by SHOT TYPE, not screen size.** A wide shot spreads 720 lines
 across a whole scene and the face gets a few dozen pixels — big pull-backs and wide
-establishing work are where the cost lands. **Close work, POV and anything where a face or
+establishing work are where it hurts. **Close work, POV and anything where a face or
 hands fill the frame pays almost nothing.** One same-prompt hands-on test judged the 720p
 model the *most* realistic of three, with fine facial detail surviving better than on
 higher-resolution rivals.

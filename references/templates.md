@@ -10,7 +10,7 @@ tested akasha record; the record name is cited so the source can be re-read.
 | a reference asset for a model to read | **7 blocks** | `image-prompt-format-for-references` |
 | an image a person will look at | **six slots** | `know-what-you-want-before-the-six-slots` |
 | a clip, idea clear but beats not | **5 blocks, cuts without timings** | `simple-video-prompt-format` |
-| a clip, exact seconds known, money on the line | **9 blocks, timecoded stages** | `advanced-video-prompt-format` |
+| a clip, exact seconds known, timing must be exact | **9 blocks, timecoded stages** | `advanced-video-prompt-format` |
 
 ⚠ **The simple format is not the weak option.** The source's best realism result used it.
 Reach for the advanced one when you need control over specific seconds — not because the
@@ -128,10 +128,11 @@ things are in].
 
 ## 4 — Video · advanced · 9 blocks, timecoded stages
 
-For `workflows/03-shot.md` when the seconds matter and a run costs money.
-⚠ **The character ceiling is PER MODEL — look it up in `references/models.md` first.** ~5,000 is
-not universal: Kling 3.0 Turbo is **2,500**. Every block competes for whatever the real cap is,
-and this is the most cap-hungry scaffold here. A full 9-block prompt runs ~3,800 chars.
+For `workflows/03-shot.md` when the seconds matter and the beats must land exactly.
+⚠ **Only some models cap the prompt, and the number is per model** — `references/models.md`
+records one where it bit: Kling 3.0 Turbo refuses anything over **2,500** characters. This is the
+most block-hungry scaffold here; a full 9-block prompt runs ~3,800 chars. If the model you are on
+has a known cap, count before pasting. If it has no known cap, write the prompt the shot needs.
 
 ```
 [GOAL]

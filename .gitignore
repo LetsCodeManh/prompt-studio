@@ -1,2 +1,5 @@
-projects/
+# Projects are private work — the folder ships, its contents do not.
+projects/*
+!projects/.gitkeep
+
 .DS_Store

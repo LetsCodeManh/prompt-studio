@@ -36,5 +36,3 @@ they work and how they break.
 
 - **A persistent refusal is evidence about what the model is good at**, not a defect. Two of the worst failures on record became intended effects once the ask changed.
 - **Complementary failures merge.** Right-about-X plus right-about-Y becomes one prompt, not a re-roll.
-
-Full test record (61 numbered findings): `life-os-vault/grove/quests/learning/video-prompting/`.

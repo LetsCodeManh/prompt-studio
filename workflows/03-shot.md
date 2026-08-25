@@ -25,12 +25,12 @@ a thing may be landing on the wrong element for the model. Check what is actuall
 because it changes the whole layout of the prompt.
 
 - **Simple, 5 blocks** — idea clear, beats not. Cuts carry framing but no timings; the model allocates the seconds. ⚠ Not the weak option.
-- **Advanced, 9 blocks** — the seconds matter and the run costs money. Timecoded stages, each ending `CUT` or `NO CUT`, summing to the declared duration.
+- **Advanced, 9 blocks** — the seconds matter and the timing has to be exact. Timecoded stages, each ending `CUT` or `NO CUT`, summing to the declared duration.
 
 Also decide the **shape**: cut between numbered shots · one continuous shot with internal
 beats as flowing prose · one shot sliced by timecode.
 
-⚠ **Advanced caps at ~5,000 characters** and every block competes for it.
+⚠ A full 9-block prompt runs ~3,800 characters. **If your model has a known cap** (`references/models.md` — Kling 3.0 Turbo is 2,500), count before pasting.
 
 ## The beat list
 

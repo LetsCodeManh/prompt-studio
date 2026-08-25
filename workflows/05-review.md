@@ -1,6 +1,6 @@
 # 05 — review
 
-The clip came back. This is the only step that runs after money has been spent.
+The clip came back. This is the only step that runs after a generation exists.
 
 In: the clip, `runs.md`, `shot.md`.
 
@@ -9,7 +9,7 @@ In: the clip, `runs.md`, `shot.md`.
 Ask, and say which one you think it is:
 
 - **IMPROVING** — the clip broadly works and you are raising it. Several things can change at once. Say in writing which ones moved and name the fallback before rolling.
-- **DIAGNOSING** — something specific is broken and nobody knows why. **One variable, control held.** Otherwise the credits get spent and nothing is learned.
+- **DIAGNOSING** — something specific is broken and nobody knows why. **One variable, control held.** Otherwise the runs happen and nothing is learned.
 
 Getting this wrong is expensive in both directions: one-variable when you are improving wastes runs; multi-variable when you are diagnosing wastes the *information*.
 
@@ -38,7 +38,7 @@ refusal is the effect you actually want somewhere.**
 ## ★★ Never throw a generation away
 
 **A generation is a partial result, not a verdict.** Three techniques, all the same move —
-convert sunk cost into input for the next attempt. Reach for these BEFORE re-rolling.
+convert a spent generation into input for the next attempt. Reach for these BEFORE re-rolling.
 
 **1. Salvage the good frame.** Cut the one frame or scene that has the look you wanted out of
 the failed clip, restart from that frame, prompt for a better version of the original attempt.
@@ -51,14 +51,15 @@ model in `references/models.md` has it before planning around it.
 
 **3. Chain, do not ask for length.** Feed the previous clip back in as a reference and
 describe what happens next. This also lets you introduce new subjects partway through.
-⚠ **Avoid long-duration modes** — they are several clips stitched from ONE prompt against a
-~5,000 character cap. The mechanism is a ratio: 5,000 characters over 30 seconds is ~167
-characters of direction per second; over 180 seconds it is ~28. **Six times less direction
-per second, and everything unstated falls to defaults.** A single prompt also offers no place
-to intervene, so an error in segment one compounds through all six.
+⚠ **Avoid long-duration modes** — they are several clips stitched from ONE prompt against the
+same character cap as a short one. The mechanism is a ratio: a fixed cap spread over 30 seconds
+buys six times more direction per second than the same cap spread over 180. **Everything
+unstated falls to defaults.** A single prompt also offers no place to intervene, so an error in
+segment one compounds through all six.
 
-⚠ Chaining trades against **finding 22 (chain vs star)** — chained pins compound error. Chain
-for *narrative continuation*, star from one approved still for *variations of the same beat*.
+⚠ Chaining trades against **chain vs star** (`references/video-prompting.md`) — chained pins
+compound error. Chain for *narrative continuation*, star from one approved still for
+*variations of the same beat*.
 
 ## Also
 
@@ -66,7 +67,32 @@ for *narrative continuation*, star from one approved still for *variations of th
 - **The instrument can lie.** Three times a measurement produced a confident wrong answer. If a number disagrees with what the user sees, the user is right and the instrument is the suspect.
 - **Trust the user's eye over the metric, and the metric over your own screenshot.**
 
+## Where it goes after this
+
+Every review ends in exactly one of three places. Set `status` to match — the legal values are
+in `AGENTS.md`.
+
+1. **Something is wrong** → `status` = the step the fix lives in, per the class table above.
+   Backwards is the normal case, not a failure.
+2. **It works but someone else has to say so** → `status: parked`. **Name who and what for**, in
+   `MEMORY.md`. A parked project has no next action and the agent must not invent one.
+3. **It works and it is done** → deliver, then `status: delivered`.
+
+## Delivering
+
+A project is `delivered` when all four are true:
+
+- The master is rendered at the **`output.md` spec**, not at whatever the draft was. A draft that
+  was approved at a lower resolution is not the master.
+- Its **full prompt is in `runs.md`**, verbatim.
+- Every constraint in `output.md` is checked against the actual file — ratio, duration, audio,
+  and the frame policy. **A correct constraint does not enforce itself.**
+- It has been handed over, and `MEMORY.md` says where it went.
+
+⚠ **A delivered prompt is not deleted while it is still someone's fallback.** The clip file is
+not the prompt; only the prompt can be re-rolled or edited.
+
 ## Write
 
 Fill the `verdict:` line on the run in `runs.md` — good, bad, and which class each bad item was.
-Then set `status` to whichever step the fix lives in.
+Then set `status`.

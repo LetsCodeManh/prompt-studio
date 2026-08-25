@@ -9,9 +9,8 @@ In: `shot.md`, `output.md`.
 
 - The **full prompt**, in a copy block, nothing else in it.
 - **Settings**: model, duration, resolution, aspect ratio, seed if the model takes one.
-- **Pins**: which approved still goes in which slot. Check `references/models.md` — Kling 3.0 accepts `start_image` and `end_image` only.
+- **Pins**: which approved still goes in which slot. **Slots are per model — check `references/models.md`.** A model with only a start frame is not the same as one with a reference slot: a start frame puts the subject on screen at 0.0s, which kills any prompt that opens on an empty hold.
 - **Reference budget check** — 30 images / 10 videos / 10 audio hard, **1–8 distinct subjects** recommended. Angle sets of one subject group as ONE. ⚠ Maxing it is not the goal.
-- **Cost**: credits or dollars for this run, and what remains in the budget from `output.md`.
 
 ## If it loops
 
@@ -39,7 +38,7 @@ Append to `projects/<slug>/runs.md` **immediately**, before looking at the clip:
 
 ```
 ## run N — YYYY-MM-DD
-model / duration / resolution / pins / cost / job id
+model / duration / resolution / pins
 verdict: (blank until step 5)
 
 <full prompt text, verbatim>

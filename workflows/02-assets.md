@@ -3,7 +3,7 @@
 **Lock the character before anything moves.** At minimum one character. Props are optional
 and only worth a still if they carry identity (a specific lamp, a specific sign).
 
-Why this step exists: text pins a category, never an instance (finding 4). Two
+Why this step exists: text pins a category, never an instance. Two
 generations from the same character description are two different characters. An
 approved still is an instance, and step 3 pins to it.
 
@@ -23,7 +23,7 @@ In: `brief.md`.
 
 If the brief wants a real place or real geometry *and* a distinctive art style, one prompt
 loses the style, repeatedly. Do it in two stages: photoreal first, judged on composition
-only, then restyle. Stage one is throwaway and the doubled cost is acceptable.
+only, then restyle. Stage one is throwaway and the extra pass is worth it.
 
 ## Write
 

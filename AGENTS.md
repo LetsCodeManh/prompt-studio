@@ -1,9 +1,22 @@
 # studio — rules
 
-One engine. A **project** is one thing to be generated (a ghost loop, a product shot, a title card).
-Nothing in the engine is ghost-specific.
+## Start here
 
-Pipeline: **output → brief → assets → shot → render → review.**
+**This repo writes prompts. It does not generate anything.** No backend, no API call. The output
+of every project is text you paste into whatever tool you generate with.
+
+- **New thing to make?** Run `/shoot`, or read `workflows/00-output.md` and start at step 0.
+- **Coming back to something?** Read `projects/<slug>/MEMORY.md` and resume at its `status`.
+- **Want the craft, not a project?** `references/` — the rules and the scaffolds, standalone.
+
+One engine. A **project** is one thing to be generated (a ghost loop, a product shot, a title card).
+Nothing in the engine is project-specific.
+
+Pipeline: **output → brief → assets → shot → render → review → delivered.**
+
+**The repo is self-contained.** It reads nothing outside itself — no vault, no notes, no external
+findings file. Anything worth keeping gets written *into* the repo, in its own words. A rule that
+cannot be stated here does not exist here.
 
 ---
 
@@ -21,6 +34,26 @@ Pipeline: **output → brief → assets → shot → render → review.**
 
 The agent walks the steps itself, driven by `status` in the project `MEMORY.md`.
 It may not skip a gate. It may not write a project file the user has not seen.
+
+## Status — the whole state machine
+
+`status` in `MEMORY.md` is the only thing that says where a project is. These are the legal
+values. Nothing else is one.
+
+| status | means | next |
+|---|---|---|
+| `output` | slug confirmed, nothing else | `workflows/00-output.md` |
+| `brief` | constraints locked | `workflows/01-brief.md` |
+| `assets` | brief pruned and filled | `workflows/02-assets.md` |
+| `shot` | stills approved | `workflows/03-shot.md` |
+| `render` | beats approved | `workflows/04-render.md` |
+| `review` | a clip exists, unjudged | `workflows/05-review.md` |
+| `parked` | waiting on a person, not on work | nothing — **name who, and what for** |
+| `delivered` | master shipped at the `output.md` spec | nothing |
+
+Review sends a project **backwards** to whichever step the fix lives in — that is the normal
+case, not a failure. `parked` and `delivered` are the only states where the correct next action
+is to stop.
 
 ---
 
@@ -44,6 +77,7 @@ Steps 2→5 loop. Step 0 and 1 are revisited only when something upstream was wr
 - **Accepted prompt text is a locked artefact, not a draft.** Reuse it verbatim; change only the nouns the inventory changed. Paraphrasing loses what the clause bought.
 - **Name the frame, not the mood.** State a fact about what is true at a given second. Do not describe the mechanism by which it happens.
 - **The noun is the knob.** Before writing motion, inventory the still element by element and agree every name with the user. A subject called `tower` will be frozen because architecture reads as rigid.
+- **The engine emits a prompt, it never runs one.** No backend, no API call. A model's cap, duration and pin slots belong here because they change the text; what a run costs does not, and neither does which platform is paying for it.
 - **`.claude/` holds zero logic.** Delete it and the repo still works in Codex or Cursor — you lose the `/shoot` shortcut, nothing else.
 - **`AGENTS.md` is the rules file. `CLAUDE.md` is a pointer.** Never two rules files.
 
@@ -54,7 +88,7 @@ Steps 2→5 loop. Step 0 and 1 are revisited only when something upstream was wr
 - **`references/templates.md`** — the scaffolds. What to actually type. Start here.
 - `references/image-prompting.md` — the two image formats and what breaks them.
 - `references/video-prompting.md` — motion grammar, pinning, loops, failure reading.
-- `references/models.md` — durations, pins, cost, budget.
+- `references/models.md` — durations, prompt caps, pins.
 
 ---
 
@@ -63,9 +97,9 @@ Steps 2→5 loop. Step 0 and 1 are revisited only when something upstream was wr
 ```
 projects/<slug>/
   MEMORY.md    status + next step. POINTER ONLY, no data
-  output.md    venue, ratio, duration, loop, model, budget
+  output.md    venue, ratio, duration, loop, model
   brief.md     the six slots
   assets.md    each approved still + the EXACT prompt that made it
   shot.md      beat list + the approved video prompt
-  runs.md      every run: full prompt, model, settings, job id, verdict
+  runs.md      every run: full prompt, model, settings, verdict
 ```
