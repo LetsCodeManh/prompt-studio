@@ -55,4 +55,4 @@ vendor positioning, and note that resolution ceilings move fast — re-check bef
 
 ## Current budget
 
-- **1,848 Higgsfield credits, expire ~2026-09-03, non-rolling.** €47.48 already paid. Essentially unspent as of 2026-08-24.
+Per-project. Lives in each project's `output.md`, not here — this file is the engine and ships public.
