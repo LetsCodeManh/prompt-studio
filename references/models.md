@@ -4,10 +4,16 @@ Read at `workflows/00-output.md`. A constraint here outranks any creative wish.
 
 ## Video
 
-| model | duration | pins accepted | notes |
-|---|---|---|---|
-| Kling 3.0 Turbo | **3–15s, hard max 15** | `start_image`, `end_image` only | 720p / 16:9 used to date. Anything longer than 15s needs a different model or stitching. |
-| Seedance 2.0 | per Monid listing | check before use | pay-per-clip USD |
+| model | duration | prompt cap | pins accepted | notes |
+|---|---|---|---|---|
+| Kling 3.0 Turbo | **3–15s, hard max 15** | ⚠ **2,500 chars, hard** | `start_image`, `end_image` only | 720p / 16:9 used to date. Anything longer than 15s needs a different model or stitching. |
+| Seedance 2.5 | ⚠ **UNVERIFIED** | ⚠ **UNVERIFIED** | ⚠ **UNVERIFIED** | pay-per-clip USD via Monid. **Fill this row at step 0 before writing a prompt.** |
+| Seedance 2.0 | per Monid listing | — | check before use | pay-per-clip USD |
+
+⚠⚠ **The prompt cap is per model and it is not ~5,000.** `templates.md` § 4 quotes a ~5,000
+character ceiling; **Kling 3.0 Turbo is 2,500** — measured 2026-08-24 when a 3,819-char 9-block
+prompt was rejected. **Check the cap of the model you are actually on before writing, not after.**
+The 9-block format is the most cap-hungry scaffold in the repo.
 
 ⚠ **Kling-direct ≠ Higgsfield-running-Kling-3.0.** Presets tuned on one do not transfer; re-tune before switching.
 
@@ -48,6 +54,11 @@ lands on **wide shots**, not on close work. Weight a direct same-prompt hands-on
 vendor positioning, and note that resolution ceilings move fast — re-check before assuming.
 
 ## Billing
+
+⚠⚠ **Higgsfield credits and Monid USD are separate wallets.** Higgsfield credits are non-rolling
+and expire; moving a project to a Monid-billed model (Seedance) does **not** spend them, so an
+expiry deadline is not met by switching. **Check which wallet a model bills to before switching,
+and check what happens to credits already bought.**
 
 - **Higgsfield is MCP-only. There is no public REST key.** Any app built on this repo is copy-paste to the user's own authenticated session, not an API call.
 - Preflight cost checks are free — run one before a bracket.

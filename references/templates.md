@@ -129,7 +129,9 @@ things are in].
 ## 4 — Video · advanced · 9 blocks, timecoded stages
 
 For `workflows/03-shot.md` when the seconds matter and a run costs money.
-⚠ **~5,000 character ceiling** — every block competes for it.
+⚠ **The character ceiling is PER MODEL — look it up in `references/models.md` first.** ~5,000 is
+not universal: Kling 3.0 Turbo is **2,500**. Every block competes for whatever the real cap is,
+and this is the most cap-hungry scaffold here. A full 9-block prompt runs ~3,800 chars.
 
 ```
 [GOAL]
