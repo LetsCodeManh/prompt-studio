@@ -10,14 +10,9 @@ In: `brief.md`, the approved stills from `assets.md`, the duration from `output.
 ⚠ **Before writing any motion, inventory the approved still element by element and agree
 every name with the user.** This is the single highest-leverage move in the whole pipeline.
 
-The word `tower` sat in twelve hero generations. Architecture reads as rigid, so the model
-froze it and spent the entire motion budget on brightness instead. Renaming the *same
-pixels* to "interleaved curling ribbon-sheets", with `tower` deleted and
-`architecture / building / walls / masonry` pushed into the negatives, produced movement
-that eleven rounds of harder asking never touched.
-
-**The noun is the knob, and it outranks every other lever.** Also: the user's own word for
-a thing may be landing on the wrong element for the model. Check what is actually in frame.
+**The noun is the knob, and it outranks every other lever** — the evidence is in
+`references/video-prompting.md` § The grammar knobs. Write the inventory into `shot.md`:
+each element, the name agreed for it, and the name it must NOT be given.
 
 ## Choose the format first — GATE 5a
 
@@ -45,7 +40,7 @@ Walk the duration second by second. This is the part the user can actually judge
 
 Keep it in plain language. No prompt syntax. The user reads it and says what is wrong.
 
-## GATE 5
+## GATE 5b
 
 The user approves the beat list. **Only then** is the prompt written.
 
@@ -54,7 +49,7 @@ The user approves the beat list. **Only then** is the prompt written.
 - **Name every carrier you want moving**, each with a **physical part** and a **verb pair**: lip *rolls further over and eases back* · speckle *densens and thins* · fringes *bloom outward and are pulled back in*. An abstract verb on an unnamed part animates nothing.
 - **State facts about frames, not mechanisms.** "By 2 seconds no dark band or ground line exists anywhere in frame" works. "The ground peels away" produced black ridges and drips; "lifts off as flat sheets" produced literal flying sheet metal. Describing *how* invents nouns, and invented nouns get built.
 - **Push every invented noun into the negatives** once you notice it — sheets, plates, blades, slabs, ridges, embers.
-- **Reuse accepted clauses verbatim.** Change only the nouns the inventory changed. A paraphrase of a working clause loses exactly what the clause bought.
+- **Reuse accepted clauses verbatim.** Change only the nouns the inventory changed.
 - **Place the cuts, do not ban them globally.** `NO CUT` on the first and last stage, so the clip opens and closes held. ⚠ Silence is not neutral — **the model learned "video" from already-edited footage, so cutting is its default**, and a cut is how it hides a continuity failure it could not hold. Suppressing it removes the escape hatch.
 - **Give an arc, not an event list** — `calm → threat → transformation → aftermath`.
 - **Style is a fixed preamble**, declared once for the whole clip, not per shot.
@@ -65,9 +60,7 @@ The user approves the beat list. **Only then** is the prompt written.
 
 `projects/<slug>/shot.md` — the approved beat list and the full prompt text. Set `status: render`.
 
-## Rules earned
+## The law behind it
 
-- **A pre-rendered clip cannot be approached.** Flying toward a subject enlarges pixels that already exist; anything sharper is invented detail, which is identity drift. Travel feeling comes from things **passing** the lens, not things growing.
-- **Chain vs star.** Every serial pin makes the next generation depend on the *worst* frame of the last, so error compounds along a chain. Independent generations fail locally and early. Prefer a star from one approved still.
-- **First and last frames must share geometry**, or the model manufactures a seam. A negative cannot create a correspondence that is not there — banning fades only moves where the model hides the cut.
-- **A first authored motion prompt names every carrier it wants moving.** The "one target per generation" law governs micro-edits chasing a missing layer *after the fact* — not the first pass. An accepted idle drove six carriers at once; a deliberately minimal one moved nothing at all.
+`references/video-prompting.md` — the grammar knobs, chain-vs-star pinning, first/last frame
+geometry, and why a camera cannot approach a pre-rendered subject.

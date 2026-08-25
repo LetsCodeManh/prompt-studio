@@ -30,11 +30,8 @@ only, then restyle. Stage one is throwaway and the extra pass is worth it.
 `projects/<slug>/assets.md` — one section per asset: role, approved file path, **full prompt text**, model, date.
 Set `status: shot`.
 
-## Rules earned
+## The law behind it
 
-- **Style is category-not-instance, same as subject.** "Sumi-e ink wash" is a thousand hands. If you attach both a subject reference and a style reference, **assign the roles explicitly in the prompt** or the style image donates its content too.
-- **Named converges, invented scatters** — and it works per element, not per prompt. One invented element in an otherwise named scene is where the drift lands.
-- **Models differ on reference fidelity.** Character-holding from an uploaded reference is an axis a version bump can lose. Check it on your subject, do not assume the newer model wins.
-- **A picture can be finished and the diagram still fail.** If the image has to communicate something structural, judge that separately from whether it looks good.
-- **A reference only pins what it resolves.** A subject that is small and distant in the reference carries too little information to drive a close-up — the close roll silently redesigns it. Below some apparent size a reference stops being identity and becomes suggestion.
-- ⚠ **Do not build a character sheet.** It was a compression trick for a world with one or two reference slots. With thirty available, separate photographs carry more detail — the sheet compresses away exactly the information that keeps a face stable.
+`references/image-prompting.md` § Format B and § Cross-cutting — why a reference is read and
+not viewed, what it fails to pin, and the two-reference role problem.
+`references/templates.md` § 1 — the 7 blocks, and ⚠ **why character sheets are obsolete.**

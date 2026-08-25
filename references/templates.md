@@ -1,18 +1,18 @@
 # templates — the scaffolds
 
-Findings say what is true. **These say what to type.** Every one is transcribed from a
-tested akasha record; the record name is cited so the source can be re-read.
+Findings say what is true. **These say what to type.** Every scaffold here was transcribed
+from a tested generation, not from a vendor guide.
 
 ## Pick one
 
-| you are making | use | record |
+| you are making | use | § |
 |---|---|---|
-| a reference asset for a model to read | **7 blocks** | `image-prompt-format-for-references` |
-| an image a person will look at | **six slots** | `know-what-you-want-before-the-six-slots` |
-| a clip, idea clear but beats not | **5 blocks, cuts without timings** | `simple-video-prompt-format` |
-| a clip, exact seconds known, timing must be exact | **9 blocks, timecoded stages** | `advanced-video-prompt-format` |
+| a reference asset for a model to read | **7 blocks** | § 1 |
+| an image a person will look at | **six slots** | § 2 |
+| a clip, idea clear but beats not | **5 blocks, cuts without timings** | § 3 |
+| a clip, exact seconds known, timing must be exact | **9 blocks, timecoded stages** | § 4 |
 
-⚠ **The simple format is not the weak option.** The source's best realism result used it.
+⚠ **The simple format is not the weak option.** The best realism result on record used it.
 Reach for the advanced one when you need control over specific seconds — not because the
 other is for beginners.
 
@@ -252,10 +252,3 @@ stated with identical confidence, and the further the ask reaches from the pixel
 of the answer is invented.** Useful for reverse-engineering a look you like. Do not trust it
 about anything not visible.
 
----
-
-Sources, all in `~/Developer/akasha/records/`: `image-prompt-format-for-references` ·
-`know-what-you-want-before-the-six-slots` · `simple-video-prompt-format` ·
-`advanced-video-prompt-format` · `the-prompt-is-a-shot-list` ·
-`negatives-constrain-blanks-delegate` · `references-are-counted-in-distinct-subjects` ·
-`an-image-read-backwards-into-its-spec`

@@ -8,6 +8,7 @@ of every project is text you paste into whatever tool you generate with.
 - **New thing to make?** Run `/shoot`, or read `workflows/00-output.md` and start at step 0.
 - **Coming back to something?** Read `projects/<slug>/MEMORY.md` and resume at its `status`.
 - **Want the craft, not a project?** `references/` — the rules and the scaffolds, standalone.
+- **Never seen this repo?** `README.md`, and `projects/_template/` for the shape of a project.
 
 One engine. A **project** is one thing to be generated (a ghost loop, a product shot, a title card).
 Nothing in the engine is project-specific.
@@ -26,11 +27,12 @@ cannot be stated here does not exist here.
 
 | # | Gate | Nothing proceeds until |
 |---|------|------------------------|
-| 1 | Project creation | user confirms the slug |
+| 1 | Project creation | user confirms the slug — `workflows/00-output.md` |
 | 2 | Output constraints | user confirms venue, duration, ratio, model |
 | 3 | Brief slots | user prunes + fills |
 | 4 | Asset still | user approves a generated image |
-| 5 | Shot beats | user approves the beat list before the prompt is emitted |
+| 5a | Shot format | user picks simple or advanced before any content is written |
+| 5b | Shot beats | user approves the beat list before the prompt is emitted |
 
 The agent walks the steps itself, driven by `status` in the project `MEMORY.md`.
 It may not skip a gate. It may not write a project file the user has not seen.
@@ -79,7 +81,8 @@ Steps 2→5 loop. Step 0 and 1 are revisited only when something upstream was wr
 - **The noun is the knob.** Before writing motion, inventory the still element by element and agree every name with the user. A subject called `tower` will be frozen because architecture reads as rigid.
 - **The engine emits a prompt, it never runs one.** No backend, no API call. A model's cap, duration and pin slots belong here because they change the text; what a run costs does not, and neither does which platform is paying for it.
 - **`.claude/` holds zero logic.** Delete it and the repo still works in Codex or Cursor — you lose the `/shoot` shortcut, nothing else.
-- **`AGENTS.md` is the rules file. `CLAUDE.md` is a pointer.** Never two rules files.
+- **`AGENTS.md` is the rules file. `CLAUDE.md` is a pointer. `README.md` is for the human** — what the pipeline is and how to start, no rules. Never two rules files.
+- **One rule, one home.** `references/` holds the craft law and its evidence — it reads standalone. `workflows/` hold procedure, gates and what to write. A workflow may *name* a rule in a line and link to it; it may not restate it. Two copies of a rule is one rule that will go stale.
 
 ---
 
@@ -93,6 +96,8 @@ Steps 2→5 loop. Step 0 and 1 are revisited only when something upstream was wr
 ---
 
 ## Project layout
+
+Copy `projects/_template/` — the one project folder that ships — and fill it as you go.
 
 ```
 projects/<slug>/

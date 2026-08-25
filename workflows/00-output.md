@@ -6,6 +6,20 @@ written, and each one has invalidated a whole round of generation at least once.
 
 In: a rough intent ("a ghost loop for a mini-golf hole").
 
+## GATE 1 — the slug
+
+Nothing exists until the project does. Propose a slug from the intent — lowercase, hyphenated,
+the thing itself and not the venue (`grey-lady`, not `minigolf-screen-3`). **The user confirms
+it.** Then copy `projects/_template/` to `projects/<slug>/`, which is what the six files look
+like, and set `status: output` in its `MEMORY.md`.
+
+```bash
+cp -r projects/_template projects/<slug>
+```
+
+The template ships filled with the field schema and nothing else. Overwrite the placeholders as
+each step earns them — do not delete a file because it is not filled yet.
+
 ## Ask, one at a time
 
 1. **Where does it play?** Physical screen, web page, projector, phone. Ambient light? Blacklight/UV? Is there a physical frame or bezel around the screen that crops it?

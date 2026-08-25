@@ -8,7 +8,6 @@ Read at `workflows/00-output.md`. A constraint here outranks any creative wish.
 |---|---|---|---|---|
 | Kling 3.0 Turbo | **3–15s, hard max 15** | ⚠ **2,500 chars, hard** | `start_image`, `end_image` only | 720p / 16:9 used to date. Anything longer than 15s needs a different model or stitching. |
 | Seedance 2.5 | 4–30s | ≥3,819 chars (measured; not 2,500) | reference-image slot, **separate from any start frame** — a reference does not become frame 0 | 480p / 720p. Up to 30 images, each **labelled in the prompt text**; the model will not guess which is which |
-| Seedance 2.0 | check before use | — | check before use | |
 
 ⚠⚠ **A cap only belongs in the table above once a model has actually refused a prompt.**
 Kling 3.0 Turbo's 2,500 is here because it rejected a 3,819-character prompt. The same 2,500 was

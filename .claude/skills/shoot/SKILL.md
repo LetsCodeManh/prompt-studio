@@ -7,4 +7,7 @@ Read `AGENTS.md`, then `workflows/00-output.md`.
 
 If the user named an existing project, read `projects/<slug>/MEMORY.md` and resume at its `status`.
 
+Otherwise start at GATE 1 in `workflows/00-output.md` — confirm a slug, then
+`cp -r projects/_template projects/<slug>`.
+
 Follow the step order. Do not skip a gate.

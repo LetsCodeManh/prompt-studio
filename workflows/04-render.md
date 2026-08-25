@@ -10,7 +10,7 @@ In: `shot.md`, `output.md`.
 - The **full prompt**, in a copy block, nothing else in it.
 - **Settings**: model, duration, resolution, aspect ratio, seed if the model takes one.
 - **Pins**: which approved still goes in which slot. **Slots are per model — check `references/models.md`.** A model with only a start frame is not the same as one with a reference slot: a start frame puts the subject on screen at 0.0s, which kills any prompt that opens on an empty hold.
-- **Reference budget check** — 30 images / 10 videos / 10 audio hard, **1–8 distinct subjects** recommended. Angle sets of one subject group as ONE. ⚠ Maxing it is not the goal.
+- **Reference budget check** — 30 images / 10 videos / 10 audio hard, **1–8 distinct subjects** recommended. Angle sets of one subject group as ONE, and ⚠ maxing it is not the goal. Full budget, including video and audio limits → `references/templates.md` § 5.
 
 ## If it loops
 

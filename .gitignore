@@ -1,5 +1,7 @@
 # Projects are private work — the folder ships, its contents do not.
+# _template is the exception: it is the shipped example of the file shapes.
 projects/*
 !projects/.gitkeep
+!projects/_template/
 
 .DS_Store
