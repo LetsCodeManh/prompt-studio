@@ -3,7 +3,7 @@
 What **changes**. The still already carries what is on screen, so this step never
 re-describes the subject — it only moves it.
 
-In: `brief.md`, the approved stills from `assets.md`, the duration from `output.md`.
+In: `brief.md`, the approved stills from `assets/`, the duration from `output.md`.
 
 ## Step 0 of this step — the inventory
 
@@ -58,7 +58,23 @@ The user approves the beat list. **Only then** is the prompt written.
 
 ## Write
 
-`projects/<slug>/shot.md` — the approved beat list and the full prompt text. Set `status: render`.
+`projects/<slug>/shot.md` — the inventory, the approved beat list, and **exactly ONE prompt: the
+next one to run.** Set `status: render`.
+
+⚠⚠ **One live prompt. `runs.md` is the archive.** When a prompt has been run, its verbatim text
+belongs in `runs.md` and it is **deleted from `shot.md`** — not kept "for reference", not left
+above the new version. Two prompt blocks in `shot.md` is the state where nobody can say which text
+to paste, and it is the single most common way this repo gets confusing to use.
+
+Open `shot.md` with the answer to *what do I paste right now*:
+
+```
+## NEXT — v10, UNRUN
+Attach: assets/G-three-quarter.png alone, no pins. 10s, 9:16, 720p.
+```
+
+If nothing is written yet, say **that**, in those words. An empty NEXT block is information; a
+stale one is a trap.
 
 ## The law behind it
 

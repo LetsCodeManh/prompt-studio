@@ -74,6 +74,8 @@ Steps 2→5 loop. Step 0 and 1 are revisited only when something upstream was wr
 
 ## Hard rules
 
+- **One live prompt, one archive. `shot.md` holds EXACTLY ONE prompt — the next one to run.** The moment it runs it moves to `runs.md` and `shot.md` carries its replacement or nothing. Two prompt blocks in `shot.md` is a bug: it is how a session ends with nobody able to say which text to paste. **Superseding a prompt means deleting it from `shot.md`, and that is safe precisely because `runs.md` already has it verbatim.** Everything else in `shot.md` — inventory, beats, verdicts, fallbacks — accumulates freely. Only prompt blocks are unique.
+- **`MEMORY.md` is a pointer and nothing else.** Status, the single next action, what is blocked. **No history, no narrative, no re-litigating.** Every project file grew a diary in `MEMORY.md` and stopped being scannable, which is the failure this rule exists to stop. A fact about the shot lives in `shot.md`; a fact about an asset lives with that asset.
 - **Store the FULL PROMPT, never the job id.** A job id is a receipt, not a record. Every run goes in `projects/<slug>/runs.md` with its exact prompt text. The v3 Grey Lady prompt was nearly lost because only an 8-character job id was written down.
 - **Model the output before writing the prompt.** Venue physics are knowable in advance. Three separate ghost re-briefs were each caused by skipping this.
 - **Accepted prompt text is a locked artefact, not a draft.** Reuse it verbatim; change only the nouns the inventory changed. Paraphrasing loses what the clause bought.
@@ -81,6 +83,7 @@ Steps 2→5 loop. Step 0 and 1 are revisited only when something upstream was wr
 - **The noun is the knob.** Before writing motion, inventory the still element by element and agree every name with the user. A subject called `tower` will be frozen because architecture reads as rigid.
 - **The engine emits a prompt, it never runs one.** No backend, no API call. A model's cap, duration and pin slots belong here because they change the text; what a run costs does not, and neither does which platform is paying for it.
 - **`.claude/` holds zero logic.** Delete it and the repo still works in Codex or Cursor — you lose the `/shoot` shortcut, nothing else.
+- **An asset's `.png` next to its `.md` IS the generated flag.** Same stem, same folder. Never add a "rendered: yes/no" field — `assets.md` claimed asset F was unrendered for a day while F sat on disk, because a status field is a second copy of a fact the filesystem already holds.
 - **`AGENTS.md` is the rules file. `CLAUDE.md` is a pointer. `README.md` is for the human** — what the pipeline is and how to start, no rules. Never two rules files.
 - **One rule, one home.** `references/` holds the craft law and its evidence — it reads standalone. `workflows/` hold procedure, gates and what to write. A workflow may *name* a rule in a line and link to it; it may not restate it. Two copies of a rule is one rule that will go stale.
 
@@ -101,10 +104,22 @@ Copy `projects/_template/` — the one project folder that ships — and fill it
 
 ```
 projects/<slug>/
-  MEMORY.md    status + next step. POINTER ONLY, no data
+  MEMORY.md    status + the single next action. POINTER ONLY, no history
   output.md    venue, ratio, duration, loop, model
   brief.md     the six slots
-  assets.md    each approved still + the EXACT prompt that made it
-  shot.md      beat list + the approved video prompt
-  runs.md      every run: full prompt, model, settings, verdict
+  assets/
+    README.md          the index — role, file, which shots use it
+    <letter>-<role>.md one asset: its FULL prompt, why it exists, how to attach it
+    <letter>-<role>.png the render. Present = generated. Absent = not
+  shot.md      inventory + beats + THE ONE PROMPT TO RUN NEXT
+  runs.md      append-only. Every run that happened, full prompt, settings, verdict
 ```
+
+**The live/archive split is the spine of the layout.** `shot.md` answers *what do I paste right
+now* and stays short because it holds one prompt. `runs.md` answers *what did we already try* and
+grows forever, which is fine — it is read backwards and never edited.
+
+**One file per asset, no pointer chain.** `assets/README.md` is an index, not a hop: it names roles
+and routing. The prompt for asset G lives in `assets/G-three-quarter.md`, one file away, next to
+`assets/G-three-quarter.png`. Do not add a third level of indirection between an asset and its
+prompt.

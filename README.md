@@ -38,22 +38,29 @@ not write a project file you have not seen.
 
 ## What you get
 
-Every project is a folder of six plain markdown files. Look at
+Every project is a folder of five plain markdown files and an assets folder. Look at
 [projects/_template/](projects/_template/) — that is exactly the shape, with the fields
 explained. Copy it to start by hand, or let `/shoot` do it.
 
 ```
 projects/<slug>/
-  MEMORY.md    where this project is. Status, and what it is waiting on
+  MEMORY.md    where this project is. Status, and the one next action
   output.md    venue, ratio, duration, loop, model
   brief.md     the six slots
-  assets.md    each approved still + the EXACT prompt that made it
-  shot.md      the beat list + the approved video prompt
-  runs.md      every run: full prompt, settings, verdict
+  assets/      one file per approved still, each next to its .png
+  shot.md      the beat list + THE ONE PROMPT TO RUN NEXT
+  runs.md      every run that happened: full prompt, settings, verdict
 ```
+
+**`shot.md` holds exactly one prompt — the next one to run.** When you run it, it moves to
+`runs.md` and is deleted from `shot.md`. That is the whole answer to *which of these do I paste*:
+the live file has one, and the archive has all the rest.
 
 The point of `runs.md`: **the full prompt text is stored, never the job id.** A job id is a
 receipt. Only a prompt can be re-rolled, edited or handed to someone else.
+
+An asset's `.png` sits next to its `.md`, same name. **If the image is there, it was generated** —
+there is no status field to go stale.
 
 Your projects are gitignored — the folder ships, its contents stay yours. `_template` is the
 one exception.

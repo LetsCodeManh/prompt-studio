@@ -44,4 +44,11 @@ verdict: (blank until step 5)
 <full prompt text, verbatim>
 ```
 
-⚠ **Never write only the job id.** Set `status: review`.
+⚠ **Never write only the job id.**
+
+⚠⚠ **Then CUT the prompt out of `shot.md`.** It has just moved from live to archive, and
+`shot.md` holds exactly one prompt: the next one to run, or none. Copying is not moving — leaving
+it in both files is the bug this rule exists to stop (`AGENTS.md`, hard rules). `shot.md`'s NEXT
+block now reads either the new version, or *nothing is written yet*.
+
+Set `status: review`.

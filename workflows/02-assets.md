@@ -27,7 +27,29 @@ only, then restyle. Stage one is throwaway and the extra pass is worth it.
 
 ## Write
 
-`projects/<slug>/assets.md` — one section per asset: role, approved file path, **full prompt text**, model, date.
+**One folder, one file per asset, no `assets.md`.**
+
+```
+projects/<slug>/assets/
+  README.md            index only — the table below, plus role assignment if >1 attaches at once
+  D-full-figure.md     role · model · date · WHY it exists · full prompt · how to attach it
+  D-full-figure.png    the render
+```
+
+`README.md` is an index and never holds a prompt:
+
+| asset | role | approved | used by |
+|---|---|---|---|
+| `D-full-figure` | the primary pin | 2026-08-24 | beats 3, 4 |
+
+⚠ **No `rendered:` field anywhere.** The `.png` beside the `.md` is the flag — present means
+generated. A status field is a second copy of a fact the filesystem already holds, and it goes
+stale (`AGENTS.md`, hard rules).
+
+⚠ **Anything an attaching prompt MUST carry goes in the asset's own file**, under a heading that
+says so — a crop that must not be reproduced, a background that must be ignored. That is the
+clause travelling with the thing it describes, instead of being remembered.
+
 Set `status: shot`.
 
 ## The law behind it
