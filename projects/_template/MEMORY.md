@@ -13,7 +13,7 @@ status: output
 
 ⚠ **No history here. No narrative, no war stories, no re-litigating a settled call.** A fact about
 the shot lives in `shot.md`; a fact about an asset lives in that asset's file; what a run proved
-lives in `runs.md`. This file goes stale the fastest and is read the most, so it stays four lines
+lives in `runs/`. This file goes stale the fastest and is read the most, so it stays four lines
 long. If a paragraph here is worth keeping, it belongs in one of the siblings.
 
 **Open:**

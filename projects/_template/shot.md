@@ -8,7 +8,7 @@ Attach: <which asset file, alone or with roles assigned> · pins: <none / which>
 <duration, ratio, resolution, model>
 
 ⚠⚠ **Exactly ONE prompt lives in this file — the one to run next.** The moment a prompt is run it
-moves to `runs.md` and is **deleted from here**. That is safe: `runs.md` has it verbatim, forever.
+moves to `runs/` and is **deleted from here**. That is safe: `runs/` has it verbatim, forever.
 Two prompt blocks in this file is the state where nobody can say which text to paste.
 
 ## Inventory
@@ -43,4 +43,4 @@ Character count: <n> against the model's cap.
 
 <Grows freely — this is not a prompt, so it does not compete for the one live slot. What was
 tried, what it proved, what the next version must therefore do. Verdicts and as-run text stay in
-`runs.md`; this is the reasoning, not the archive.>
+`runs/`; this is the reasoning, not the archive.>

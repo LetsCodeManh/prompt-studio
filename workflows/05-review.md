@@ -2,7 +2,7 @@
 
 The clip came back. This is the only step that runs after a generation exists.
 
-In: the clip, `runs.md`, `shot.md`.
+In: the clip, `runs/`, `shot.md`.
 
 ## First — which mode?
 
@@ -84,7 +84,7 @@ A project is `delivered` when all four are true:
 
 - The master is rendered at the **`output.md` spec**, not at whatever the draft was. A draft that
   was approved at a lower resolution is not the master.
-- Its **full prompt is in `runs.md`**, verbatim.
+- Its **full prompt is in `runs/`**, verbatim.
 - Every constraint in `output.md` is checked against the actual file — ratio, duration, audio,
   and the frame policy. **A correct constraint does not enforce itself.**
 - It has been handed over, and `MEMORY.md` says where it went.
@@ -94,5 +94,5 @@ not the prompt; only the prompt can be re-rolled or edited.
 
 ## Write
 
-Fill the `verdict:` line on the run in `runs.md` — good, bad, and which class each bad item was.
+Fill the `verdict:` line on the run in `runs/` — good, bad, and which class each bad item was.
 Then set `status`.

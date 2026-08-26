@@ -49,15 +49,18 @@ projects/<slug>/
   brief.md     the six slots
   assets/      one file per approved still, each next to its .png
   shot.md      the beat list + THE ONE PROMPT TO RUN NEXT
-  runs.md      every run that happened: full prompt, settings, verdict
+  runs/        every run that happened: one .txt per run + a log with the verdicts
 ```
 
 **`shot.md` holds exactly one prompt — the next one to run.** When you run it, it moves to
-`runs.md` and is deleted from `shot.md`. That is the whole answer to *which of these do I paste*:
+`runs/` and is deleted from `shot.md`. That is the whole answer to *which of these do I paste*:
 the live file has one, and the archive has all the rest.
 
-The point of `runs.md`: **the full prompt text is stored, never the job id.** A job id is a
-receipt. Only a prompt can be re-rolled, edited or handed to someone else.
+The point of `runs/`: **the full prompt text is stored, never the job id.** A job id is a receipt.
+Only a prompt can be re-rolled, edited or handed to someone else.
+
+Each run's prompt is its own `.txt`, so `diff runs/09-v10.txt runs/10-v11.txt` tells you exactly
+what changed between two attempts.
 
 An asset's `.png` sits next to its `.md`, same name. **If the image is there, it was generated** —
 there is no status field to go stale.

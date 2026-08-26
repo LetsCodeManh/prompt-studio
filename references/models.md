@@ -27,7 +27,7 @@ there is, and a vendor blog is not a spec sheet.**
 Two stills generated in GPT, then three clips: **two on Kling 3.0, one on Seedance 2.5**.
 Verdict was instant and unhedged — **Seedance 2.5 won outright**. ~100 credits for the set.
 
-⚠ **Read this as a preference, not a law, until the prompts are in `projects/grey-lady/runs.md`.**
+⚠ **Read this as a preference, not a law, until the prompts are in `projects/grey-lady/runs/`.**
 It is unrecorded whether both engines received the identical string, and a two-against-one
 comparison with an unpinned prompt cannot separate *the model is better* from *that prompt
 suited it*. The rule this repo already carries applies to its own test: one variable.

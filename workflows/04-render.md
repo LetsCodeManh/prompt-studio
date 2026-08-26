@@ -34,15 +34,30 @@ construction. No interpolation risk, no drift, no end-pin slot needed.
 
 ## After the run
 
-Append to `projects/<slug>/runs.md` **immediately**, before looking at the clip:
+Two files, **immediately**, before looking at the clip:
+
+1. **`projects/<slug>/runs/NN-vN.txt`** — the prompt **exactly as pasted, and nothing else in the
+   file.** No heading, no settings, no commentary. This is what makes runs diffable.
+2. **A section appended to `projects/<slug>/runs/README.md`** — the log:
 
 ```
-## run N — YYYY-MM-DD
-model / duration / resolution / pins
+## run N — YYYY-MM-DD, vN — <one-line verdict>
+
+| field | value |
+|---|---|
+| model / duration / resolution | |
+| references / pins | which asset in which slot |
+
 verdict: (blank until step 5)
 
-<full prompt text, verbatim>
+**Prompt as run: [`NN-vN.txt`](NN-vN.txt)**
 ```
+
+⚠ **Only what actually ran goes in `runs/`.** A version that was written and abandoned has no file
+there — `runs/` records history, not intent.
+
+★ **The payoff:** `diff runs/09-v10.txt runs/10-v11.txt` answers *what exactly did I change* in one
+command. When a result shifts and nobody can say why, that diff is the answer.
 
 ⚠ **Never write only the job id.**
 

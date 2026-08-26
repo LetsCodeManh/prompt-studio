@@ -74,9 +74,9 @@ Steps 2→5 loop. Step 0 and 1 are revisited only when something upstream was wr
 
 ## Hard rules
 
-- **One live prompt, one archive. `shot.md` holds EXACTLY ONE prompt — the next one to run.** The moment it runs it moves to `runs.md` and `shot.md` carries its replacement or nothing. Two prompt blocks in `shot.md` is a bug: it is how a session ends with nobody able to say which text to paste. **Superseding a prompt means deleting it from `shot.md`, and that is safe precisely because `runs.md` already has it verbatim.** Everything else in `shot.md` — inventory, beats, verdicts, fallbacks — accumulates freely. Only prompt blocks are unique.
+- **One live prompt, one archive. `shot.md` holds EXACTLY ONE prompt — the next one to run.** The moment it runs it moves to `runs/` and `shot.md` carries its replacement or nothing. Two prompt blocks in `shot.md` is a bug: it is how a session ends with nobody able to say which text to paste. **Superseding a prompt means deleting it from `shot.md`, and that is safe precisely because `runs/` already has it verbatim.** Everything else in `shot.md` — inventory, beats, verdicts, fallbacks — accumulates freely. Only prompt blocks are unique.
 - **`MEMORY.md` is a pointer and nothing else.** Status, the single next action, what is blocked. **No history, no narrative, no re-litigating.** Every project file grew a diary in `MEMORY.md` and stopped being scannable, which is the failure this rule exists to stop. A fact about the shot lives in `shot.md`; a fact about an asset lives with that asset.
-- **Store the FULL PROMPT, never the job id.** A job id is a receipt, not a record. Every run goes in `projects/<slug>/runs.md` with its exact prompt text. The v3 Grey Lady prompt was nearly lost because only an 8-character job id was written down.
+- **Store the FULL PROMPT, never the job id.** A job id is a receipt, not a record. Every run goes in `projects/<slug>/runs/` as its own `.txt`, with its exact prompt text. The v3 Grey Lady prompt was nearly lost because only an 8-character job id was written down.
 - **Model the output before writing the prompt.** Venue physics are knowable in advance. Three separate ghost re-briefs were each caused by skipping this.
 - **Accepted prompt text is a locked artefact, not a draft.** Reuse it verbatim; change only the nouns the inventory changed. Paraphrasing loses what the clause bought.
 - **Name the frame, not the mood.** State a fact about what is true at a given second. Do not describe the mechanism by which it happens.
@@ -112,12 +112,19 @@ projects/<slug>/
     <letter>-<role>.md one asset: its FULL prompt, why it exists, how to attach it
     <letter>-<role>.png the render. Present = generated. Absent = not
   shot.md      inventory + beats + THE ONE PROMPT TO RUN NEXT
-  runs.md      append-only. Every run that happened, full prompt, settings, verdict
+  runs/
+    README.md          the log — one section per run: settings, verdict, link to its prompt
+    NN-vN.txt          ONE run's prompt, exactly as pasted. Nothing else in the file
 ```
 
 **The live/archive split is the spine of the layout.** `shot.md` answers *what do I paste right
-now* and stays short because it holds one prompt. `runs.md` answers *what did we already try* and
+now* and stays short because it holds one prompt. `runs/` answers *what did we already try* and
 grows forever, which is fine — it is read backwards and never edited.
+
+**One `.txt` per run, holding only the prompt.** That is what makes runs diffable:
+`diff runs/09-v10.txt runs/10-v11.txt` shows the delta between two versions and nothing else — no
+verdict prose in the way. A version that was **never run has no file here**; the folder is a record
+of what happened, not of what was written.
 
 **One file per asset, no pointer chain.** `assets/README.md` is an index, not a hop: it names roles
 and routing. The prompt for asset G lives in `assets/G-three-quarter.md`, one file away, next to

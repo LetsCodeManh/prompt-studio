@@ -61,8 +61,8 @@ The user approves the beat list. **Only then** is the prompt written.
 `projects/<slug>/shot.md` — the inventory, the approved beat list, and **exactly ONE prompt: the
 next one to run.** Set `status: render`.
 
-⚠⚠ **One live prompt. `runs.md` is the archive.** When a prompt has been run, its verbatim text
-belongs in `runs.md` and it is **deleted from `shot.md`** — not kept "for reference", not left
+⚠⚠ **One live prompt. `runs/` is the archive.** When a prompt has been run, its verbatim text
+belongs in `runs/` and it is **deleted from `shot.md`** — not kept "for reference", not left
 above the new version. Two prompt blocks in `shot.md` is the state where nobody can say which text
 to paste, and it is the single most common way this repo gets confusing to use.
 
